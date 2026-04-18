@@ -1,0 +1,2 @@
+# No Python dependencies are required for this project.
+# This file is included for repository completeness.
